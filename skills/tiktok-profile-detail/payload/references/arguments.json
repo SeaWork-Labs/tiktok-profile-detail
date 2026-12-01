@@ -1,0 +1,37 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "uniqueId",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "用户uniqueId",
+      "descriptionEn": "User uniqueId",
+      "example": "tiktok",
+      "schema": {
+        "type": "string",
+        "description": "用户uniqueId/User uniqueId",
+        "default": "",
+        "title": "Uniqueid"
+      }
+    },
+    {
+      "name": "secUid",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "用户secUid",
+      "descriptionEn": "User secUid",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "用户secUid/User secUid",
+        "default": "",
+        "title": "Secuid"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
